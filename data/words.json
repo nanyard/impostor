@@ -184,18 +184,18 @@
       "id": "jmu",
       "name": "jmu",
       "words": [
-        { "word": "D-Hall", "hints": ["Farther"] },
-        { "word": "Shenandoah", "hints": ["Characters"] },
-        { "word": "Jennings", "hints": ["Clean"] },
-        { "word": "The Village", "hints": ["Bop"] },
-        { "word": "Shorts", "hints": ["Evil"] },
-        { "word": "Lakeside", "hints": ["Cops"] },
-        { "word": "Bluestone", "hints": ["Old"] },
-        { "word": "Hillside", "hints": ["Poor"] },
-        { "word": "Festival", "hints": ["Windows"] },
-        { "word": "UREC", "hints": ["Sweats"] },
-        { "word": "Frat Row", "hints": ["Trash"] },
-        { "word": "Devon Lane", "hints": ["Go to"] }
+        { "word": "D-Hall", "hints": ["Farther", "Location"] },
+        { "word": "Shenandoah", "hints": ["Characters", "Location"] },
+        { "word": "Jennings", "hints": ["Clean", "Location"] },
+        { "word": "The Village", "hints": ["Bop", "Location"] },
+        { "word": "Shorts", "hints": ["Evil", "Location"] },
+        { "word": "Lakeside", "hints": ["Cops", "Location"] },
+        { "word": "Bluestone", "hints": ["Old", "Location"] },
+        { "word": "Hillside", "hints": ["Poor", "Location"] },
+        { "word": "Festival", "hints": ["Windows", "Location"] },
+        { "word": "UREC", "hints": ["Sweats", "Location"] },
+        { "word": "Frat Row", "hints": ["Trash", "Location"] },
+        { "word": "Devon Lane", "hints": ["Go to", "Location"] }
       ]
     },
     {
