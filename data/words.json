@@ -196,38 +196,6 @@
         { "word": "Frat Row", "hints": ["Trash", "Location"] },
         { "word": "Devon Lane", "hints": ["Go to", "Location"] }
       ]
-    },
-    {
-      "id": "slime",
-      "name": "slime",
-      "words": [
-        { "word": "Boyd", "hints": ["Gray"] },
-        { "word": "Dara", "hints": ["Kitchen"] },
-        { "word": "Ana Maria", "hints": ["Immigration"] },
-        { "word": "Samuel Minh", "hints": ["Criminal"] },
-        { "word": "Noah Cha", "hints": ["Korean"] },
-        { "word": "Caroline Kolleiker", "hints": ["Colossal"] },
-        { "word": "Danielle Hunter", "hints": ["Dance"] },
-        { "word": "Luke Heslep", "hints": ["Loud"] },
-        { "word": "Cooper Cloern", "hints": ["Dyslexia"] }
-      ]
-    },
-    {
-      "id": "family",
-      "name": "Family",
-      "words": [
-        { "word": "Kaela", "hints": ["sibling"] },
-        { "word": "Eilise", "hints": ["sibling"] },
-        { "word": "Mary-Kate", "hints": ["sibling"] },
-        { "word": "Erin", "hints": ["sibling"] },
-        { "word": "Will", "hints": ["sibling"] },
-        { "word": "Nathan", "hints": ["sibling"] },
-        { "word": "Mumzie", "hints": ["extended"] },
-        { "word": "Poppie", "hints": ["extended"] },
-        { "word": "Grammy", "hints": ["extended"] },
-        { "word": "Took", "hints": ["extended"] },
-        { "word": "Pat", "hints": ["extended"] }
-      ]
     }
   ]
 }
