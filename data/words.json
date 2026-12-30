@@ -216,17 +216,17 @@
       "id": "family",
       "name": "Family",
       "words": [
-        { "word": "Kaela", "hints": ["person", "sibling"] },
-        { "word": "Eilise", "hints": ["person", "sibling"] },
-        { "word": "Mary-Kate", "hints": ["person", "sibling"] },
-        { "word": "Erin", "hints": ["person", "sibling"] },
-        { "word": "Will", "hints": ["person", "sibling"] },
-        { "word": "Nathan", "hints": ["person", "sibling"] },
-        { "word": "Mumzie", "hints": ["person", "extended"] },
-        { "word": "Poppie", "hints": ["person", "extended"] },
-        { "word": "Grammy", "hints": ["person", "extended"] },
-        { "word": "Took", "hints": ["person", "extended"] },
-        { "word": "Pat", "hints": ["person", "extended"] }
+        { "word": "Kaela", "hints": ["sibling"] },
+        { "word": "Eilise", "hints": ["sibling"] },
+        { "word": "Mary-Kate", "hints": ["sibling"] },
+        { "word": "Erin", "hints": ["sibling"] },
+        { "word": "Will", "hints": ["sibling"] },
+        { "word": "Nathan", "hints": ["sibling"] },
+        { "word": "Mumzie", "hints": ["extended"] },
+        { "word": "Poppie", "hints": ["extended"] },
+        { "word": "Grammy", "hints": ["extended"] },
+        { "word": "Took", "hints": ["extended"] },
+        { "word": "Pat", "hints": ["extended"] }
       ]
     }
   ]
