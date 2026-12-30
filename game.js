@@ -1,6 +1,6 @@
 export const MIN_PLAYERS = 4;
 export const DELIBERATION_MS = 5 * 60 * 1000;
-export const IMPOSTOR_THRESHOLD = 7;
+export const IMPOSTOR_THRESHOLD = 10;
 export const IMPOSTOR_COOLDOWN_ROUNDS = 2;
 export const MAX_IMPOSTOR_STREAK = 2;
 export const INNOCENT_POINTS = 5;
