@@ -19,7 +19,7 @@ Then open <http://localhost:8000>.
 - Impostors know each other and share one target, always an innocent player.
 - Innocents see the category and secret word.
 - Impostors see the category, shared target, fellow impostor (if any), and one hint.
-- Hints cycle through each word’s 2–3 hints when that word is reused.
+- Hints cycle through each word’s 1–3 hints when that word is reused.
 
 ### Scoring
 
@@ -70,14 +70,14 @@ Edit `data/words.json`:
       "id": "food-drink",
       "name": "Food & Drink",
       "words": [
-        { "word": "Pizza", "hints": ["cheese", "Italy", "slice"] }
+        { "word": "Pizza", "hints": ["naples", "cardboard", "triangles"] }
       ]
     }
   ]
 }
 ```
 
-Every word needs 2–3 short hints. Category settings update automatically from this file. Keep at least one word in every category.
+Every word needs 1–3 single-word hints. Hints should be oblique and varied — no repeating the answer word or its roots, and no shared hints across words — so the impostor has to work to blend in. Category settings update automatically from this file. Keep at least one word in every category.
 
 ## Deploy to GitHub Pages
 
